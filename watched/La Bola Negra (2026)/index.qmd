@@ -1,0 +1,35 @@
+---
+title: La Bola Negra
+author: Javier Ambrossi, Javier Calvo
+date: '2026-11-29'
+categories:
+- Drama
+- War
+- Movie
+image: poster.jpg
+subtitle: ★★★★½
+rating: 4.5
+year: '2026'
+read_year: '2026'
+body-classes: project-detail-view
+language:
+  title-block-author-single: Director
+  title-block-published: Watched
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](poster.jpg){fig-alt="Cover"}
+:::
+
+*No review yet.*
+
+[View on Letterboxd](https://letterboxd.com/film/la-bola-negra/)
