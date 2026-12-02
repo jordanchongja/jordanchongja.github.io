@@ -8,8 +8,8 @@ categories:
 - Science Fiction
 - Movie
 image: poster.jpg
-subtitle: ★★★
-rating: 3.0
+subtitle: ★★
+rating: 2.0
 year: '2018'
 read_year: earlier
 body-classes: project-detail-view

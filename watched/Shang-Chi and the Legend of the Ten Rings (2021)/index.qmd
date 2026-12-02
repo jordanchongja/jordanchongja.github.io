@@ -8,8 +8,8 @@ categories:
 - Action
 - Movie
 image: poster.jpg
-subtitle: ★★
-rating: 2.0
+subtitle: ★½
+rating: 1.5
 year: '2021'
 read_year: earlier
 body-classes: project-detail-view

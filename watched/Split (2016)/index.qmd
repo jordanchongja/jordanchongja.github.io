@@ -7,8 +7,8 @@ categories:
 - Thriller
 - Movie
 image: poster.jpg
-subtitle: ★★★
-rating: 3.0
+subtitle: ★★★★
+rating: 4.0
 year: '2016'
 read_year: earlier
 body-classes: project-detail-view

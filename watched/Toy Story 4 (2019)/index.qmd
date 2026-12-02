@@ -9,8 +9,8 @@ categories:
 - Family
 - Movie
 image: poster.jpg
-subtitle: ★★★
-rating: 3.0
+subtitle: ★★½
+rating: 2.5
 year: '2019'
 read_year: '2026'
 body-classes: project-detail-view

@@ -8,8 +8,8 @@ categories:
 - Horror
 - Movie
 image: poster.jpg
-subtitle: ★★★
-rating: 3.0
+subtitle: ★★½
+rating: 2.5
 year: '2017'
 read_year: earlier
 body-classes: project-detail-view

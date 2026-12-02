@@ -9,8 +9,8 @@ categories:
 - Fantasy
 - Movie
 image: poster.jpg
-subtitle: ★★★
-rating: 3.0
+subtitle: ★★★½
+rating: 3.5
 year: '2026'
 read_year: earlier
 body-classes: project-detail-view

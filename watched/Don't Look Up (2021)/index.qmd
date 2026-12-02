@@ -8,8 +8,8 @@ categories:
 - Drama
 - Movie
 image: poster.jpg
-subtitle: ★★★★
-rating: 4.0
+subtitle: ★★★★½
+rating: 4.5
 year: '2021'
 read_year: earlier
 body-classes: project-detail-view

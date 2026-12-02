@@ -9,8 +9,8 @@ categories:
 - Animation
 - Movie
 image: poster.jpg
-subtitle: ★★★★
-rating: 4.0
+subtitle: ★★★★½
+rating: 4.5
 year: '2025'
 read_year: '2026'
 body-classes: project-detail-view

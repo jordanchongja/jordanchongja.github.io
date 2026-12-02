@@ -7,8 +7,8 @@ categories:
 - Crime
 - Movie
 image: poster.jpg
-subtitle: ★★★★★
-rating: 5.0
+subtitle: ★★★★½
+rating: 4.5
 year: '2025'
 read_year: earlier
 body-classes: project-detail-view
