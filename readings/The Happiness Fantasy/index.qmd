@@ -1,18 +1,18 @@
 ---
 title: The Happiness Fantasy
 author: Carl Cederström
-date: '2025-10-31'
+date: '2023-01-13'
 categories:
 - History
 - Book
 image: cover.jpg
 subtitle: ★★
 rating: 2
-read_year: earlier
+read_year: '2023'
 top_read: false
 body-classes: project-detail-view
 language:
-  title-block-published: Added
+  title-block-published: Finished
 include-before-body:
   text: '<div style=''margin-top: 50px;''></div>'
 ---

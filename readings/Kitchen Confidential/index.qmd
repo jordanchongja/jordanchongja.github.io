@@ -1,0 +1,73 @@
+---
+title: Kitchen Confidential
+author: Anthony Bourdain
+date: '2025-11-04'
+categories:
+- Biography & Autobiography
+- Book
+image: cover.jpg
+subtitle: ★★★★★ | adventures in the culinary underbelly
+rating: 5
+read_year: '2025'
+top_read: false
+body-classes: project-detail-view
+language:
+  title-block-published: Finished
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](cover.jpg){fig-alt="Cover"}
+:::
+
+## Summary
+
+## Reading Journey
+- 2025-08-18: Started
+- 2025-08-18: 49
+    - 28 mins
+- 2025-08-18: 67
+    - 10 mins
+- 2025-08-18: 68
+    - 1 mins
+- 2025-08-18: 75
+    - 13 mins
+- 2025-08-18: 97
+    - 15 mins
+- 2025-08-18: 102
+    - 3 mins
+- 2025-08-19: 134
+    - 21 mins
+- 2025-08-19: 136
+    - 1 mins
+- 2025-08-20: 215
+    - 47 mins
+- 2025-08-21: 244
+    - 23 mins
+- 2025-08-21: 270
+    - 22 mins
+- 2025-08-21: 310
+    - 32 mins
+- 2025-08-21: 344
+    - 24 mins
+- 2025-08-22: 345
+    - 1 mins
+- 2025-08-22: 346
+    - 1 mins
+- 2025-11-04: 347
+    - 1 mins
+- 2025-11-04: Finished
+- Total Time Taken: 4 hours and 3 minutes
+
+## Goodreads Review
+oh my poor boy Tony, why did you have to go so soon. I think many people my age and in our time have a kind of para-social relationship with Tony, because he's the embodiment of yolo and living your life to the fullest. He encourages people to travel, to see, to explore and to experience; not just the luxury travel destinations, but to sit on a stool in Vietnam and have Pho with the locals. I kinda resonate with this, travelling is a great way to broaden your horizons and to gain a sense of sonder about the lived experiences of others in the world, but i also feel its a shortcut, a kind of drug to quickly gain a a sense of awe about the world. And as soon as the week/month is over and you go back to your daily life, the drone and dread of daily life sets back in again and the only fix is another trip you have next year to get another hit of awe and wonder. Tony always encouraged us to travel, but i feel you can run and hide in all corners of the world, but at the end of the day, the one thing you can never run from is yourself, and i wish perhaps Tony could have stayed in one place enough to be happy with himself, perhaps we could have had more episodes to watch. 
+
+Ok i realised i didn't even review the book. Ok i love how this book gives a glimpse into Tony's life and background and how he got to where he was. It covers most of his early life and not so much about his kitchen life and cheffing it up and he doesn't offer concrete steps or anything like that on how to become a Michelin chef, more on experiences, the feeling of being in a line, being in a brigade, the feeling of being a chef.

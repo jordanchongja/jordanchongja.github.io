@@ -1,0 +1,61 @@
+---
+title: A Beginner's Guide to Dying
+author: Simon Boas
+date: '2026-02-13'
+categories:
+- Psychology
+- Book
+image: cover.jpg
+subtitle: ''
+rating: 0
+read_year: '2026'
+top_read: false
+body-classes: project-detail-view
+language:
+  title-block-published: Finished
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](cover.jpg){fig-alt="Cover"}
+:::
+
+## Summary
+
+## Reading Journey
+- 2026-01-07: Started
+- 2026-01-07: 2
+    - 2 mins
+- 2026-01-08: 25
+    - 23 mins
+- 2026-01-08: 35
+    - 17 mins
+- 2026-01-09: 45
+    - 22 mins
+- 2026-01-09: 52
+    - 9 mins
+- 2026-01-16: 68
+    - 18 mins
+- 2026-02-13: 70
+    - 3 mins
+- 2026-02-13: 71
+    - 2 mins
+- 2026-02-13: 72
+    - 2 mins
+- 2026-02-13: Finished
+- Total Time Taken: 1 hours and 38 minutes
+
+## Goodreads Review
+I've unfortunately forgot that i read this book but i did indeed read it and i guess its because its full of pithy quotes and quips which i just love. The author finds a way to joke about his situation and finds it in his heart to forgive the medical staff that constantly misdiagnosed him and finds a way to make the best of the time that he has left, all while enjoying his chardonnay. The author reads like a wine mom, constantly unabbreviated and making light of the situation even in the face of his inevitable death. The book reads like a fun 'Tuesdays with Morrie' and is a constant reminder, now that i'm reaching quarterlife, that death, like taxes, inevitably catches up with all. At my current stage of life, the feeling of youth is slipping by me, and all i've even known to be is young but i'm feeling age catch up to me with the ache in my bones everyday i wake. I relate to this book and i give it 3.5 stars.
+
+## Bookmarks
+> until bit by bit the walls of the ego recede, and your life becomes increasingly merged in the universal life. An individual human existence should be like a river: small at first, narrowly contained within its banks, and rushing passionately past rocks and over waterfalls. Gradually the river grows wider, the banks recede, the waters flow more quietly, and in the end, without any visible break, they become merged in the sea, and painlessly lose their individual being. The man who, in old age, can see his life in this way, will not suffer from the fear of death, since the things he cares for will continue
+> *2026-02-13*

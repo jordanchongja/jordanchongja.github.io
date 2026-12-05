@@ -1,18 +1,18 @@
 ---
 title: Think Again
 author: Adam Grant
-date: '2025-10-31'
+date: '2023-01-06'
 categories:
 - Business & Economics
 - Book
 image: cover.jpg
 subtitle: ★★★ | The Power of Knowing what You Don't Know
 rating: 3
-read_year: earlier
+read_year: '2023'
 top_read: false
 body-classes: project-detail-view
 language:
-  title-block-published: Added
+  title-block-published: Finished
 include-before-body:
   text: '<div style=''margin-top: 50px;''></div>'
 ---

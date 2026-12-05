@@ -1,0 +1,57 @@
+---
+title: Open Water
+author: Caleb Azumah Nelson
+date: '2025-11-04'
+categories:
+- Fiction
+- Book
+image: cover.jpg
+subtitle: ''
+rating: 0
+read_year: '2025'
+top_read: false
+body-classes: project-detail-view
+language:
+  title-block-published: Finished
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](cover.jpg){fig-alt="Cover"}
+:::
+
+## Summary
+
+## Reading Journey
+- 2025-08-19: Started
+- 2025-08-19: 22
+    - 5 mins
+- 2025-08-21: 23
+    - 1 mins
+- 2025-08-22: 78
+    - 23 mins
+- 2025-08-22: 81
+    - 2 mins
+- 2025-08-22: 101
+    - 12 mins
+- 2025-08-22: 122
+    - 9 mins
+- 2025-08-22: 230
+    - 40 mins
+- 2025-08-22: 232
+    - 2 mins
+- 2025-11-04: 234
+    - 1 mins
+- 2025-11-04: Finished
+- Total Time Taken: 1 hours and 36 minutes
+
+## Goodreads Review
+There is some really good writing in this, but i think people like what they can relate to and i can't really relate to this book given there is a element of race in it, but i still think its a good book, storyline is good character development and they feel real.

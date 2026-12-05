@@ -1,0 +1,47 @@
+---
+title: Who Moved My Cheese
+author: Spencer Johnson
+date: '2025-12-27'
+categories:
+- Business & Economics
+- Book
+image: cover.jpg
+subtitle: ★★★
+rating: 3
+read_year: '2025'
+top_read: false
+body-classes: project-detail-view
+language:
+  title-block-published: Finished
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](cover.jpg){fig-alt="Cover"}
+:::
+
+## Reading Journey
+- 2025-12-22: Started
+- 2025-12-22: 1
+    - 1 mins
+- 2025-12-23: 49
+    - 25 mins
+- 2025-12-27: 50
+    - 1 mins
+- 2025-12-27: 51
+    - 1 mins
+- 2025-12-27: Finished
+- Total Time Taken: 28 minutes
+
+## Goodreads Review
+Who the heck moved my cheese??? Revolutionary for its time, don't be a lazy bum, but i feel the times have changed and constantly adapting and learning is no longer enough, the mouse better be orchestrating a fleet of parallel autonomous deep learning agents to synergize across temporal fields and maximize shareholder value else he'd be better off just waiting for the cheese to run out. I feel like in a time where a single income could get a house, a nice car and pay for a year vacation, the book would be useful, but in a time where we're cooked, Elon has all the cheese and he's burning it in his rockets to fuel his colony on mars, there's no point man. HUSS HUSS HUSS WHILE YALL ARE SLEEPING I AM EATING ALL THE CHEESE. WHO ATE MY GODDAMMN CHEESE.
+
+# Bookmarks

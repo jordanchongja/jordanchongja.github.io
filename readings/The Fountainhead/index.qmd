@@ -6,8 +6,8 @@ categories:
 - Fiction
 - Book
 image: cover.jpg
-subtitle: ★
-rating: 1
+subtitle: ''
+rating: 0
 read_year: earlier
 top_read: false
 body-classes: project-detail-view

@@ -1,0 +1,34 @@
+---
+title: Animal Farm
+author: George Orwell
+date: '2026-12-04'
+categories:
+- Fiction
+- Book
+image: cover.jpg
+subtitle: ★★★★★
+rating: 5
+read_year: earlier
+top_read: false
+body-classes: project-detail-view
+language:
+  title-block-published: Added
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](cover.jpg){fig-alt="Cover"}
+:::
+
+## Reading Journey
+
+## Goodreads Review
+Two legs bad four legs good. The more feet the better. Read this a while ago and i feel the caricatures of society and of man/pigs/trillionaires as a whole still stay relevant even in this day and age and still a good read.

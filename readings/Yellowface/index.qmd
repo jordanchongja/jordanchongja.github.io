@@ -1,0 +1,41 @@
+---
+title: Yellowface
+author: R. F. Kuang
+date: '2025-07-24'
+categories:
+- Fiction
+- Book
+image: cover.jpg
+subtitle: ''
+rating: 0
+read_year: '2025'
+top_read: false
+body-classes: project-detail-view
+language:
+  title-block-published: Finished
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](cover.jpg){fig-alt="Cover"}
+:::
+
+## Summary
+
+## Reading Journey
+- 2025-07-24: Started
+- 2025-07-24: 1
+    - 1 mins
+- 2025-07-24: Finished
+- Total Time Taken: 1 minutes
+
+## Goodreads Review
+No clue why people enjoy this book. I'm sure R.F. Kuang is a really good author but this book was just not it for me, half of the book is twitter discourse and the protagonist grappling with the twitter haters. Then we have a "twist" at the end which is just some random person, i mean it had to be, and so the story throughout, i really don't get the point of the story in the first place and so the protagonist is just paranoid throughout the story and just like oh what would happen if, oh no what's going wrong? And so not a good book, i'd not waste my time, sorry Ms Kuang

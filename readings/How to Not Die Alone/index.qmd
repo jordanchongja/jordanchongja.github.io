@@ -1,0 +1,67 @@
+---
+title: How to Not Die Alone
+author: Logan Ury
+date: '2025-12-29'
+categories:
+- Psychology
+- Book
+image: cover.jpg
+subtitle: ''
+rating: 0
+read_year: '2025'
+top_read: false
+body-classes: project-detail-view
+language:
+  title-block-published: Finished
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](cover.jpg){fig-alt="Cover"}
+:::
+
+## Summary
+
+## Reading Journey
+- 2025-12-27: Started
+- 2025-12-27: 50
+    - 21 mins
+- 2025-12-27: 52
+    - 3 mins
+- 2025-12-28: 58
+    - 9 mins
+- 2025-12-28: 88
+    - 19 mins
+- 2025-12-29: 188
+    - 57 mins
+- 2025-12-29: 262
+    - 38 mins
+- 2025-12-29: 263
+    - 1 mins
+- 2025-12-29: Finished
+- Total Time Taken: 2 hours and 28 minutes
+
+## Goodreads Review
+yeah quite a good book, perhaps just another framework in the mountain of many where people can diagnose and cleanly slot themselves into one of three/four archetypes, think about "oooh this is just like me" and seek the solutions to their issues. But as a clear maximiser, I find that knowing the problem does not guarantee that they will be solved. As i embark on yet another breakup on my epic of finding the one that maximizes all the stats, i find myself with the sweet pain of knowing seeing myself commit the same mistakes as i have before, again and again. But alas, one must imagine Sisyphus happy and as i push this lovely trauma boulder intricately carved by my very lovely parents, I am at the very least able to identify that I am a maximiser and I should not be breaking up in the hopes that one day i can be truly known by somebody. Bad! Bad! Bad! Shame!
+
+## Bookmarks
+> What’s your goal? To have the world’s best coffee machine or to be happy? If it’s happiness you’re after, it’s the subjective experience, not the objective result, that really matters. While the quality of coffee is important, how we feel about that coffee is paramount.
+> *2025-12-28*
+
+> Kahneman summarized this research finding perfectly: “Nothing in life is as important as you think it is while you are thinking about it.” Merely thinking about something accentuates the differences
+> *2025-12-29*
+
+> A good relationship has space for different people with different hobbies.
+> *2025-12-29*
+
+> EXERCISE: Answer the All About Us Questions
+> Set aside one night per conversation. I recommend doing an activity together first to help you feel connected. Psychotherapist Esther Perel notes that one of the moments when we feel most attracted to our partners is when we admire their individual talents. Invest in that attraction by teaching each other a new skill. If one of you is a great cook, why not teach the other a new recipe?
+> *2025-12-29*
