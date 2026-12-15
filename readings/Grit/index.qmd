@@ -6,8 +6,8 @@ categories:
 - Business & Economics
 - Book
 image: cover.jpg
-subtitle: ★★★★ | (Vermilion Life Essentials)
-rating: 4
+subtitle: (Vermilion Life Essentials)
+rating: 0
 read_year: '2026'
 top_read: false
 body-classes: project-detail-view

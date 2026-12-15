@@ -1,0 +1,66 @@
+---
+title: 'Quarterlife: The Search for Self in Early Adulthood'
+author: Satya Doyle Byock
+date: '2026-07-21'
+categories:
+- Psychology
+- Book
+image: cover.jpg
+subtitle: ★★★
+rating: 3
+read_year: earlier
+top_read: false
+body-classes: project-detail-view
+language:
+  title-block-published: Added
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](cover.jpg){fig-alt="Cover"}
+:::
+
+> [!summary] Summary of the topic + Key Learnings and Takeaways
+> xxx
+
+# Definitions
+
+
+
+***
+# Concepts
+
+
+### 1. Separation
+
+**The Concept:** This is the process of untangling yourself from the expectations of your parents, your education system, and society. It’s figuring out who you are when you aren’t just following the prescribed "next step." **How it relates to you:** You are living this right now. Graduating from SMU and navigating your SAF officer reservist duties marked the end of highly structured, externally dictated systems. Even stepping away from the Natixis contract to find a role that better fits your specific analytical ambitions was a massive "Separation" move. You are deciding what trajectory actually makes sense for you, rather than just taking the default path.
+
+### 2. Listening
+
+**The Concept:** Once you clear the noise of external expectations, you have to tune into your own internal signals, curiosities, and values. It requires paying attention to what genuinely engages you, without judging it against what you "should" be doing. **How it relates to you:** You have already built an incredible infrastructure for this. Your use of a Second Brain in Notion and Obsidian, and tracking your reading habits through your Kobo SQLite data, are literal tools for self-listening. You’ve listened to your genuine pull toward quantitative finance, market microstructure, and stochastic calculus, rather than forcing yourself into a generic finance box.
+
+### 3. Building
+
+**The Concept:** This is where you take action based on what you heard during the Listening phase. You start constructing a life, career, and relationships that actually align with your authentic self. It’s about creating new, self-chosen structures. **How it relates to you:** Starting this new role is the ultimate "Building" phase. You are taking all the deep technical work you’ve done—like your interactive options pricing workbench and your backtesting pipelines—and applying it to a professional environment. Building also applies personally, like planning a BTO with your partner and establishing a life together that supports both of your goals.
+
+### 4. Integrating
+
+**The Concept:** The final step is merging the internal and external. It is finding the equilibrium between being a "Stability Type" and a "Meaning Type." It means having a life that pays the bills and provides security, but also feels vibrant and deeply true to who you are. **How it relates to you:** As you step into a high-performance role in global markets or quantitative research, the challenge will be integration. It’s about bringing your full self to the job while fiercely protecting your "Meaning" outlets. The rigor of a new tech or quant role provides the stability and intellectual challenge, but true integration means ensuring you still have the time and energy for lead climbing, dialing in your Fujifilm film recipes, and mastering the CAGED system on your guitar. The goal isn't to let the new job consume you, but to have it fund and support a well-rounded life.
+
+Stepping into this new role isn't just about learning the ropes at a new firm; it's the beginning of your Building and Integrating phases. You’ve done the hard work of figuring out what you want—now you get to execute it.
+
+***
+# Related Concepts
+- 
+
+***
+# Sources
+-

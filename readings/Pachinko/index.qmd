@@ -6,8 +6,8 @@ categories:
 - Fiction
 - Book
 image: cover.jpg
-subtitle: ★★★★★ | The New York Times Bestseller
-rating: 5
+subtitle: ★★★★ | The New York Times Bestseller
+rating: 4
 read_year: '2025'
 top_read: false
 body-classes: project-detail-view

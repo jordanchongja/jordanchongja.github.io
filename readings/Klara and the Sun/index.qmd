@@ -8,8 +8,8 @@ categories:
 - Fiction, science fiction, general
 - speculative fiction
 image: cover.jpg
-subtitle: ★★★★★
-rating: 5
+subtitle: ★★★★
+rating: 4
 read_year: '2026'
 top_read: true
 body-classes: project-detail-view

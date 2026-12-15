@@ -6,8 +6,8 @@ categories:
 - Biography & Autobiography
 - Book
 image: cover.jpg
-subtitle: ★★★★★ | A Memoir
-rating: 5
+subtitle: ★★★★ | A Memoir
+rating: 4
 read_year: '2025'
 top_read: false
 body-classes: project-detail-view

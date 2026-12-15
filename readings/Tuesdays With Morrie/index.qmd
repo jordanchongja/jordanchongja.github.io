@@ -6,11 +6,10 @@ categories:
 - Biography & Autobiography
 - Book
 image: cover.jpg
-subtitle: ★★★★★ | The most uplifting book ever written about the importance of human
-  connection
-rating: 5
+subtitle: The most uplifting book ever written about the importance of human connection
+rating: 0
 read_year: '2025'
-top_read: true
+top_read: false
 body-classes: project-detail-view
 language:
   title-block-published: Finished
