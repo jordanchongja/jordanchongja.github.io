@@ -1,18 +1,18 @@
 ---
 title: 'Quarterlife: The Search for Self in Early Adulthood'
 author: Satya Doyle Byock
-date: '2026-07-21'
+date: '2026-11-02'
 categories:
 - Psychology
 - Book
 image: cover.jpg
 subtitle: ★★★
 rating: 3
-read_year: earlier
+read_year: '2026'
 top_read: false
 body-classes: project-detail-view
 language:
-  title-block-published: Added
+  title-block-published: Finished
 include-before-body:
   text: '<div style=''margin-top: 50px;''></div>'
 ---
@@ -64,3 +64,37 @@ Stepping into this new role isn't just about learning the ropes at a new firm; i
 ***
 # Sources
 -
+
+## Reading Journey
+- 2026-07-08: Started
+- 2026-07-08: 3
+    - 2 mins
+- 2026-07-10: 14
+    - 5 mins
+- 2026-07-20: 19
+    - 12 mins
+- 2026-07-20: 54
+    - 63 mins
+- 2026-07-21: 88
+    - 31 mins
+- 2026-07-21: 122
+    - 30 mins
+- 2026-07-21: 124
+    - 2 mins
+- 2026-07-22: 130
+    - 6 mins
+- 2026-07-22: 131
+    - 2 mins
+- 2026-11-02: 174
+    - 18 mins
+- 2026-11-02: 187
+    - 27 mins
+- 2026-11-02: Finished
+- Total Time Taken: 3 hours and 17 minutes
+
+## Bookmarks
+> For Stability Types, the move toward meaning frequently requires a need to “let go.” This loss of control, or loss of plans, is a kind of sacrifice, the death of a former life or giving up of something that feels impossible to live without. To let go means to surrender to the end of the old way of living and to the beginning of something new. It means surrendering to one’s life and path, a path that is not entirely within one’s control. But this idea is hard to convey
+> *2026-07-21*
+
+> Many Quarterlifers feel, instinctively, that they’re not pushing themselves hard enough, like there’s an invisible inner hurdle that they need to overcome as much as there are external obstacles to be pushed through. Danny struggled with this feeling all the time, trying to discern what was his own laziness or physical fatigue, and what was pure avoidance at any given moment
+> *2026-07-22*
