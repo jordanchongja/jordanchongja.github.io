@@ -7,8 +7,8 @@ categories:
 - War
 - Movie
 image: poster.jpg
-subtitle: ★★★★½
-rating: 4.5
+subtitle: ★★★★★
+rating: 5.0
 year: '2026'
 read_year: '2026'
 body-classes: project-detail-view
