@@ -1,0 +1,40 @@
+---
+title: Dune
+author: Denis Villeneuve
+date: '2026-12-26'
+categories:
+- Science Fiction
+- Adventure
+- Movie
+image: poster.jpg
+subtitle: ★★★★★
+rating: 5.0
+year: '2021'
+read_year: '2026'
+body-classes: project-detail-view
+language:
+  title-block-author-single: Director
+  title-block-published: Watched
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](poster.jpg){fig-alt="Cover"}
+:::
+
+## Letterboxd Review
+This review may contain spoilers.
+
+Yeah really nice, I think was putting off the movies for abit since they seemed like a chore to get through, but the plot is reasonable, as much as sci-fi goes and really really good cinematography, very good use of colors and camerawork. 
+
+Really interesting that the Harkonnens are basically Immortal Joe from Mad Max but with abit more tech. But yeah 10/10 should have watched earlier i guess.
+
+[View on Letterboxd](https://letterboxd.com/film/dune-2021/)

@@ -1,0 +1,44 @@
+---
+title: 'Dune: Part Two'
+author: Denis Villeneuve
+date: '2026-12-26'
+categories:
+- Adventure
+- Science Fiction
+- Movie
+image: poster.jpg
+subtitle: ★★★★★
+rating: 5.0
+year: '2024'
+read_year: '2026'
+body-classes: project-detail-view
+language:
+  title-block-author-single: Director
+  title-block-published: Watched
+include-before-body:
+  text: '<div style=''margin-top: 50px;''></div>'
+---
+
+
+<style>
+  #quarto-margin-sidebar {
+    padding-top: 50px;
+  }
+</style>
+
+::: {.media-cover}
+![](poster.jpg){fig-alt="Cover"}
+:::
+
+## Letterboxd Review
+Yeah just like Dune 1, was putting off watching it because i thought it would be a drag, but really nice watch actually. I like how the houses are basically just Game of Thrones. And i like that the action is fast, they decide to do something, no dilly dally, they get into it. War. 
+
+I like that they can control the worms as well though. I hope none of the little worms die. 
+
+Oh oh, the fights is very lord of the rings Battle of Five Armies, it's great. 
+
+I like the attention to detail, Chani puts the blue armband so we can kinda see her in battle? 
+
+Amazing, i like how if there's no need for a long drawn out battle, then there is no battle, people just die.
+
+[View on Letterboxd](https://letterboxd.com/film/dune-part-two/)
